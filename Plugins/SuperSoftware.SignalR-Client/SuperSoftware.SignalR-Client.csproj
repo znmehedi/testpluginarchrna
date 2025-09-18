@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>SuperSoftware.SignalR_Client</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	<OutputPath>..\..\SuperSoftware\Plugins\$(MSBuildProjectName)\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Framework\SuperSoftware.bridge\SuperSoftware.bridge.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="ExtraLibs\Ecentric.PosBuddyClient.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+	<ItemGroup>
+		<Reference Include="Ecentric.PosBuddyClient">
+			<HintPath>Ecentric.PosBuddyClient.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+</Project>
